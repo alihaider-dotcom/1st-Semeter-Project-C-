@@ -1,0 +1,2 @@
+admin ADMIN +923123456789 abc@gmail.com login
+ADMIN ADMIN +923123456789 abc@gmail.com LOGIN
